@@ -6,7 +6,7 @@ interface Resume {
     resumePath: string;
     feedback: Feedback;
 }
-
+interface x{ }
 interface Feedback {
     overallScore: number;
     ATS: {
